@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0104;
+  --foreground: #ffffff;
+  --primary-red: #ff2f4e;
+  --accent-crimson: #ec1f3e;
+  --accent-orange: #f75a0e;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: "Plus Jakarta Sans", "Outfit", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+.bg-glassy {
+  -webkit-backdrop-filter: blur(4.5px);
+  backdrop-filter: blur(4.5px);
+  background: #ffffff28;
+  box-shadow: 0 4px 30px #0000001a;
+}
+
+.hover-glassy {
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-glassy:hover {
+  background: #ffffff33;
+  box-shadow: 0 6px 40px #ec1f3e40;
+}
+
+.vexa-topup-card {
+  transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+}
+
+.vexa-topup-card:hover {
+  transform: rotate(5deg);
+  background: linear-gradient(197.65deg, #e90f4c 12.4%, #ec1f3e 27.93%, #f3491b 68.56%, #f75a0e 90.07%) !important;
+}
+
+.vexa-panel {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(153, 153, 153, 0.1) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0px 0px 32px 0px rgba(216, 0, 60, 0.45);
+}
+
+.vexa-btn-gradient {
+  background-image: linear-gradient(106.5deg, #e90f4c 7%, #ec1f3e 20%, #f3491b 54%, #f75a0e 72%);
+}
+
+.vexa-text-gradient {
+  background-image: linear-gradient(90deg, #ff3a66 0%, #f75a0e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean typography for authentic HTML descriptions & FAQs */
+.vexa-rich-text p {
+  margin-bottom: 0.65rem;
+  line-height: 1.65;
+}
+.vexa-rich-text ol,
+.vexa-rich-text ul {
+  padding-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.vexa-rich-text ol {
+  list-style-type: decimal;
+}
+.vexa-rich-text ul {
+  list-style-type: disc;
+}
+.vexa-rich-text li {
+  margin-bottom: 0.3rem;
+}
+.vexa-rich-text img {
+  border-radius: 0.5rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  max-width: 100%;
+  height: auto;
+}
+.vexa-rich-text a {
+  color: #ff4b72;
+  text-decoration: underline;
+}
+.vexa-rich-text iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 0.75rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+.vexa-rich-text h2,
+.vexa-rich-text h3 {
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}

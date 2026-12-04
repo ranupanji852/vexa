@@ -1,0 +1,8 @@
+{
+  "name": "Remix VexaGame - Top Up Game, Jual Beli Akun, Joki Termurah \u0026 Tercepat",
+  "description": "Top up, joki \u0026 jual beli akun termurah dan bergaransi! Ada Mobile Legends, Free Fire, PUBG, dan 20+ game lainnya. Harga terbaik \u0026 transaksi aman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
